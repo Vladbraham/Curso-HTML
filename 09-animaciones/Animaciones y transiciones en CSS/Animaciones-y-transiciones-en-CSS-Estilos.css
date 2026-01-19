@@ -1,0 +1,27 @@
+body{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.btn-modern{
+    position: relative;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(40, 40, 199);
+    color: azure;
+    /*border-bottom: 3px solid rgb(6, 6, 31);
+    */
+    cursor: pointer;
+    transition: backgrund-color 0.4s;
+}
+.btn-modern:hover{
+    position: absolute;
+    background-color: green;
+    border-bottom: 3px solid rgb(5, 33, 0);
+    color: black;
+    transform: translateY(-5px);
+}

@@ -1,0 +1,31 @@
+h1  {
+        color: blue;
+    }
+
+/*Estoy probando colores y fuentes*/
+p   {
+        color: red;
+        font-size: 15pt;
+    }
+#primera-noticia{
+    color: green;
+    font-size: 12pt;
+}
+#segunda-noticia{/*con id*/
+    color: darkorchid;
+}
+.encabezado{ /*una clase*/
+    font-size: 24pt;
+    text-transform: uppercase;
+}
+
+*.warning{/*todos los elementos*/
+    color: red;
+}
+
+/*El asterisco es un selector universal*/
+/*todos icluir h1, clases y lo que sea que queramos cambiar*/
+.autor,.fecha,.ubicacion{
+    text-decoration: underline;
+    color: black;
+}

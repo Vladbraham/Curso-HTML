@@ -1,0 +1,12 @@
+
+p {
+    color: blueviolet;
+}
+
+section.main .contenedor p{ /* clase cambiamos los colores de p en el contenedor*/
+    color: chartreuse;
+}
+.contenedor #boton-contenedor{/*ID*/
+    background-color: aqua;
+}
+

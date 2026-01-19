@@ -1,0 +1,42 @@
+.padre{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+}
+.hijo{
+    width: 50%;
+    height: 50%;
+    background-color: beige;
+   /* transition: transform 0.5s cubic-bezier(0, 0, 0.35, 1.1) 2ms;*/
+   
+}
+.padre:hover .hijo{
+    /*transform:  translateX(100%);
+    background-color: blueviolet;
+    */
+
+}
+
+@keyframes traslacion{
+    0%{
+        background-color: beige;
+        transform: translateX(0%) translateY(0%);
+    }
+    25%{
+        background-color: orange;
+        transform: translateX(100%) translateY(0%);
+       
+    }
+    50%{
+        background-color: darkgreen;
+        transform: translateX(100%) translateY(100%);
+    }
+    75%{
+        background-color: deepskyblue;
+        transform: translateX(0%) translateY(100%);
+    }
+    100%{
+        background-color: beige;
+        transform: translateX(0%) translateY(0%);
+       
+}

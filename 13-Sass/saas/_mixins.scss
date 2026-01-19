@@ -1,0 +1,8 @@
+$text-color: rgba(44, 5, 184, 0.644); /*variable*/
+
+@mixin formato-texto($bg-color: #f1f) {
+    width: 50rem;
+    color: $text-color;
+    text-transform: uppercase;
+    background-color: $bg-color;
+}

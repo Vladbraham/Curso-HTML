@@ -1,0 +1,15 @@
+:root{
+    --color-principal: rgb(255, 0, 174);
+    --ancho-principal: 120px;
+}
+.titulo{
+    color: var(--color-principal);
+}
+.footer{
+    color: var(--color-principal);
+}
+.contenedor{
+    background-color: antiquewhite;
+    padding: 1rem;
+    max-width: var(--ancho-principal);
+}

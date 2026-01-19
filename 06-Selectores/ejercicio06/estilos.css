@@ -1,0 +1,48 @@
+
+.boton{
+    padding: 50px 100px;
+    border: 1px solid #484848;
+    cursor: pointer;
+    position: relative;
+    border-radius: 1px;
+    overflow:hidden;
+}
+.boton::before{
+    content: "Pasa por encima";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform:  translate(-50%, -50%);
+    font-size: 1.6rem;
+    text-transform:none;
+    letter-spacing: .3rem;
+    font-weight: 500;
+    text-shadow: .1rem .1rem .1rem #333;
+    transition: .2s ease;
+}
+.boton::after{
+    content: "¡Hecho!";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform:  translate(-50%, -50%) scale(0);
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: .3rem;
+    font-weight: 700;
+    text-shadow: .1rem .1rem .1rem #333;
+    transition: .2s ease;
+    opacity: 0;
+}
+.boton:hover{
+    color: white;
+    background-color: green;
+}
+.boton:hover::before{
+    transform:  translate(-50%, -50%) scale(3);
+    opacity: 0;
+}
+.boton:hover::after{
+    transform:  translate(-50%, -50%) scale(1);
+    opacity: 1;
+}

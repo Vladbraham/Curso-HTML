@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudoclases</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .hover{
+            width: 300px;
+            height: 100px;
+            background-color: bisque;
+        }
+        .hover:hover { /*se activa cuando el raton pasa por encima*/
+            background-color: coral;
+        }
+        .listado{
+            padding: 15px;
+            background-color: aquamarine;
+        }
+       .listado p:first-child{/*DENTRO DE LA CLASE LISTADO LOS P, EL PRIMER P QUE SE ENCUENTRE*/
+        color: blanchedalmond;
+       }
+       /*RESPETAR EL ORDEN DE ESTOS LINKS*/
+       a:link{/*link no visitado todavia*/
+        color: deeppink;
+       }
+       a:visited{/*link visitado*/
+        color: coral;
+       }
+       a:hover{
+        color: pink;
+       }
+       a:active{
+        color: greenyellow;
+       }
+    </style>
+</head>
+<body>
+    <div class="hover">
+        <p> 
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Architecto ipsam aliquid officiis.
+        </p>
+    </div>
+    <div class="listado">
+            <p>Parrafo 1</p>
+            <p>Parrafo 2</p>
+            <p>Parrafo 3</p>
+    </div>
+   <div class="enlaces">
+    <a href="http://google.com" target="_blank">Enlace a Google</a>
+    <a href="http://marca.com" target="_blank">Enlace a Marca</a>
+   </div>
+
+
+
+
+
+</body>
+</html>

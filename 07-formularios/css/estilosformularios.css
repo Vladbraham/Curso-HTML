@@ -1,0 +1,54 @@
+.input{
+    width: 50%;
+    padding: 5px 10px;
+    border: 2px solid green;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.input[type="password"]{/*acceder al input a traves del valor type*/
+    color: red;
+}
+.input-moderno{
+    border: none;
+    border-bottom: 1px solid #e6dbdb;
+    outline: none;
+    padding: 5px ;
+    color: #999999;
+}
+.input-moderno::placeholder{
+    color: #e6dbdb;
+}
+.input-moderno:focus{
+    border-bottom: 1px solid #4e4c4c;
+}
+.input-backgroud{
+    background-color: aquamarine;
+    border: none;
+    border-radius: 5px;
+    padding:  5px 10px;
+    outline: none;
+    color: #ccc;
+    box-shadow: 0 0 10px #ccc;
+}
+.input-backgroud::placeholder{
+    color: #ccc;
+}
+.input-search{
+    padding: 10px;
+    padding-left: 30px;
+    border: none;
+    background-color: #eee;
+    border-radius: 8px;
+    margin-top: 10px;
+    background-image: url(..//img/iconsearch.png);
+    background-repeat: no-repeat;
+    background-position: 5px;
+}
+textarea{
+    resize: none;
+}
+select{
+    width: 100%;
+    padding: 15px;
+    background-color: #ccc;
+}
